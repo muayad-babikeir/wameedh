@@ -1,0 +1,1 @@
+# Wameedh Android\n\nSee [README-AR.md](README-AR.md) for Arabic setup and build instructions.\n
